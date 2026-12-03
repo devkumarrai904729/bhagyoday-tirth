@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bhagyoday Tirth Chikitsalay (भाग्योदय तीर्थ चिकित्सालय), Sagar – Multi-Speciality Charitable Hospital</title>
+    <meta name="description"
+        content="Bhagyoday Tirth Chikitsalay, Khurai Road, Sagar (MP). Cardiology, Urology, Orthopaedics, Gastro, Paediatrics, MRI/CT, Ayurveda & Naturopathy. PM-JAY empanelled. Book OPD online.">
+    <meta name="theme-color" content="#0e4f8b">
+    <meta name="robots" content="noindex"><!-- demo concept site: remove when official -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Hospital","name":"Bhagyoday Tirth Chikitsalay","alternateName":"भाग्योदय तीर्थ चिकित्सालय","url":"https://bhagyodaytirth.org","telephone":"+917582266171","foundingDate":"1993","address":{"@type":"PostalAddress","streetAddress":"Khurai Road, Acharya Vidyasagar Marg, Kareela, Shastri Nagar","addressLocality":"Sagar","addressRegion":"Madhya Pradesh","postalCode":"470002","addressCountry":"IN"},"medicalSpecialty":["Cardiovascular","Urologic","Orthopedic","Gastroenterologic","Pediatric","Obstetric","Neurologic","Dentistry","Pathology","Radiography"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"16:00"}}
+</script>
+</head>
+
+<body class="antialiased">
+    <div class="emg">
+        <div class="max-w-6xl mx-auto px-4 py-2 flex justify-between items-center gap-2"><span><span data-i="emg">🚨
+                    24×7 Emergency:</span> <a class="font-bold underline"
+                    href="tel:07582266171">07582-266171</a></span><span class="hidden sm:inline">Ambulance / Emergency →
+                <b>108</b></span></div>
+    </div>
+
+    <header class="hdr">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+            <a href="#" class="brand font-extrabold text-lg pri">🏥 Bhagyoday Tirth</a>
+            <nav class="hidden lg:flex gap-5 text-sm font-medium">
+                <a href="#depts" data-i="nDept">Departments</a><a href="#doctors" data-i="nDoc">Doctors</a><a
+                    href="#tools" data-i="nTools">Health Tools</a><a href="#facilities" data-i="nFac">Facilities</a><a
+                    href="#faq" data-i="nFaq">FAQ</a>
+            </nav>
+            <div class="flex items-center gap-2">
+                <button id="langBtn" class="ic" aria-label="Language">हिंदी</button>
+                <button id="themeBtn" class="ic" aria-label="Theme">🌙</button>
+                <a href="#booking" class="btn b1 sm" data-i="nBook">Book OPD</a>
+                <button id="menu" class="ic lg:hidden" aria-label="Menu">☰</button>
+            </div>
+        </div>
+        <div id="mnav" class="hidden lg:hidden px-4 pb-3 flex flex-col gap-2 text-sm font-medium"><a
+                href="#depts">Departments</a><a href="#doctors">Doctors</a><a href="#tools">Health Tools</a><a
+                href="#facilities">Facilities</a><a href="#faq">FAQ</a></div>
+    </header>
+
+    <main>
+        <section class="alt">
+            <div class="max-w-6xl mx-auto px-4 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <span class="tag t-pri">PM-JAY Empanelled · Cashless Insurance · Since 1993</span>
+                    <h1 class="text-4xl md:text-5xl font-extrabold mt-4 leading-tight" data-i="hT">Care with compassion
+                        for all of Bundelkhand</h1>
+                    <p class="mut mt-4" data-i="hS">A charitable multi-speciality hospital.</p>
+                    <div class="mt-6 flex flex-wrap gap-3"><a href="#booking" class="btn b1" data-i="nBook">Book
+                            OPD</a><a href="tel:07582266171" class="btn b2" data-i="call">📞 Call Hospital</a></div>
+                </div>
+                <div class="card grid grid-cols-2 gap-4 text-center rv">
+                    <div>
+                        <p class="text-3xl font-extrabold pri">12</p>
+                        <p class="mut text-sm">Departments</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-extrabold pri" id="liveCount">0</p>
+                        <p class="mut text-sm">Doctors in OPD now</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-extrabold pri">1993</p>
+                        <p class="mut text-sm">Serving since</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-extrabold pri">ICU · OT</p>
+                        <p class="mut text-sm">MRI · CT · TMT</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="depts" class="sec">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="h2" data-i="dT">Our Departments</h2>
+                <p class="sub">Modern, Ayurvedic and naturopathy care under one roof</p>
+                <div id="deptGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+            </div>
+        </section>
+
+        <section id="doctors" class="sec alt">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="h2" data-i="docT">Our Doctors</h2>
+                <p class="sub">Search by name or speciality · live OPD status (Mon–Sat)</p>
+                <div class="grid sm:grid-cols-3 gap-3 mb-6"><input id="docQ" class="field sm:col-span-2"
+                        placeholder="🔍 Search doctor, speciality, हड्डी, हृदय…" aria-label="Search doctors"><select
+                        id="docDept" class="field" aria-label="Department"></select></div>
+                <div id="docGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+                <p class="text-xs mut mt-4 text-center">OPD windows are from public listings; individual timings can
+                    change – confirm at the OPD desk.</p>
+            </div>
+        </section>
+
+        <section id="tools" class="sec">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="h2" data-i="toolT">Health Tools</h2>
+                <p class="sub">Quick helpers – guidance only, not a medical diagnosis</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="card">
+                        <h3 class="font-bold text-lg">🔎 Which department should I visit?</h3>
+                        <input id="symIn" class="field mt-3" placeholder="e.g. knee pain, बुखार, पथरी, chest pain">
+                        <div class="flex flex-wrap gap-2 mt-3"><button class="chip"
+                                data-sym="fever">Fever</button><button class="chip" data-sym="knee pain">Knee
+                                pain</button><button class="chip" data-sym="stomach acidity">Acidity</button><button
+                                class="chip" data-sym="chest pain">Chest pain</button><button class="chip"
+                                data-sym="child cough">Child cough</button></div>
+                        <button id="symGo" class="btn b1 mt-3 w-full">Suggest Department</button>
+                        <div id="symOut" class="mt-3 text-sm" aria-live="polite"></div>
+                    </div>
+                    <div class="card">
+                        <h3 class="font-bold text-lg">⚖️ BMI Calculator</h3>
+                        <div class="grid grid-cols-2 gap-3 mt-3"><input id="bmiH" class="field" type="number"
+                                inputmode="decimal" placeholder="Height (cm)"><input id="bmiW" class="field"
+                                type="number" inputmode="decimal" placeholder="Weight (kg)"></div>
+                        <button id="bmiGo" class="btn b1 mt-3 w-full">Calculate</button>
+                        <div id="bmiOut" class="mt-3" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="sec alt">
+            <div class="max-w-3xl mx-auto px-4">
+                <h2 class="h2" data-i="bkT">Book OPD Appointment</h2>
+                <div id="demoBan" class="text-center text-xs rounded-lg py-2 mb-4"
+                    style="background:#fef3c7;color:#92400e;border:1px solid #fcd34d">🧪 Demo Mode ON – no WhatsApp
+                    message is sent; you only see a preview.</div>
+                <div class="flex items-center" aria-hidden="true">
+                    <div class="dot on">1</div>
+                    <div class="ln"></div>
+                    <div class="dot">2</div>
+                    <div class="ln"></div>
+                    <div class="dot">3</div>
+                    <div class="ln"></div>
+                    <div class="dot">✓</div>
+                </div>
+                <div class="card mt-5">
+                    <div class="panel show" data-s="1">
+                        <h3 class="font-bold mb-3">Step 1 · Department & Doctor</h3>
+                        <label class="text-sm font-medium" for="bDept">Department</label><select id="bDept"
+                            class="field mt-1"></select>
+                        <label class="text-sm font-medium block mt-3" for="bDoc">Doctor</label><select id="bDoc"
+                            class="field mt-1"></select>
+                        <p id="e1" class="err"></p><button id="n1" class="btn b1 w-full mt-2">Next →</button>
+                    </div>
+                    <div class="panel" data-s="2">
+                        <h3 class="font-bold mb-3">Step 2 · Date & Time</h3>
+                        <div id="dates" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+                        <div id="slots" class="grid grid-cols-3 sm:grid-cols-4 gap-2 mt-4"></div>
+                        <p id="e2" class="err"></p>
+                        <div class="flex gap-3 mt-2"><button id="b2" class="btn b2">← Back</button><button id="n2"
+                                class="btn b1 flex-1">Next →</button></div>
+                    </div>
+                    <div class="panel" data-s="3">
+                        <h3 class="font-bold mb-3">Step 3 · Patient Details</h3>
+                        <div class="grid sm:grid-cols-2 gap-3"><input id="pn" class="field"
+                                placeholder="Patient name / नाम" maxlength="60" autocomplete="name"><input id="pa"
+                                class="field" type="number" inputmode="numeric" placeholder="Age / उम्र" min="0"
+                                max="120"></div>
+                        <div id="genders" class="grid grid-cols-3 gap-2 mt-3"><button class="chip">Male</button><button
+                                class="chip">Female</button><button class="chip">Other</button></div>
+                        <input id="pm" class="field mt-3" inputmode="numeric" maxlength="10"
+                            placeholder="Mobile (10 digit)" autocomplete="tel-national">
+                        <p id="e3" class="err"></p>
+                        <div class="flex gap-3 mt-2"><button id="b3" class="btn b2">← Back</button><button id="n3"
+                                class="btn b1 flex-1">Generate Slip</button></div>
+                    </div>
+                    <div class="panel" data-s="4">
+                        <div id="slip" class="slip"></div>
+                        <div class="grid grid-cols-2 gap-2 mt-4 noprint"><button id="wa" class="btn b3 col-span-2">💬
+                                Confirm on WhatsApp</button><button id="ics" class="btn b2">📅 Add to
+                                Calendar</button><button id="prt" class="btn b2">🖨️ Print / Save</button><button
+                                id="again" class="btn b2 col-span-2">+ New Booking</button></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="facilities" class="sec">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="h2" data-i="facT">Facilities & Schemes</h2>
+                <p class="sub">Built to make quality care affordable</p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="card hov rv">
+                        <div class="text-3xl">🛏️</div>
+                        <h3 class="font-bold mt-2">ICU & Operation Theatres</h3>
+                        <p class="mut text-sm mt-1">Critical care and surgical facilities.</p>
+                    </div>
+                    <div class="card hov rv">
+                        <div class="text-3xl">🩻</div>
+                        <h3 class="font-bold mt-2">MRI, CT Scan, X-Ray, TMT</h3>
+                        <p class="mut text-sm mt-1">In-house radiology and cardiac stress testing.</p>
+                    </div>
+                    <div class="card hov rv">
+                        <div class="text-3xl">🧪</div>
+                        <h3 class="font-bold mt-2">Path Lab & Pharmacy</h3>
+                        <p class="mut text-sm mt-1">Diagnostics and medicines at one campus.</p>
+                    </div>
+                    <div class="card hov rv">
+                        <div class="text-3xl">🌿</div>
+                        <h3 class="font-bold mt-2">Panchkarma & Naturopathy</h3>
+                        <p class="mut text-sm mt-1">Traditional therapies alongside allopathy.</p>
+                    </div>
+                    <div class="card hov rv">
+                        <div class="text-3xl">🪪</div>
+                        <h3 class="font-bold mt-2">Ayushman Bharat (PM-JAY)</h3>
+                        <p class="mut text-sm mt-1">Empanelled hospital – cashless treatment subject to scheme rules and
+                            eligibility.</p>
+                    </div>
+                    <div class="card hov rv">
+                        <div class="text-3xl">🛡️</div>
+                        <h3 class="font-bold mt-2">Cashless Insurance</h3>
+                        <p class="mut text-sm mt-1">Listed as a network hospital by insurers (e.g., Star Health).
+                            Confirm with your TPA.</p>
+                    </div>
+                </div>
+                <div class="card mt-8 rv">
+                    <h3 class="font-bold text-lg" data-i="abT">About the Trust</h3>
+                    <p class="mut mt-2">Bhagyoday Tirth is a charitable trust inspired by Jain Acharya Shri Vidyasagar
+                        Ji Maharaj. The hospital aims to offer compassionate, affordable care to the economically weaker
+                        sections of Bundelkhand through allopathic, naturopathy and Ayurvedic departments. The trust
+                        also runs Bhagyoday Tirth Pharmacy College, Sagar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="sec alt">
+            <div class="max-w-3xl mx-auto px-4">
+                <h2 class="h2" data-i="fqT">Frequently Asked Questions</h2>
+                <div class="space-y-3 mt-6">
+                    <details class="card !p-4">
+                        <summary class="flex justify-between font-semibold">OPD timings? / OPD कब चलती है? <span
+                                class="pl pri text-xl">+</span></summary>
+                        <p class="mut text-sm mt-2">Mon–Sat, 10:00 AM – 4:00 PM (doctor-wise timings vary). सोम–शनि,
+                            सुबह 10 से शाम 4 बजे।</p>
+                    </details>
+                    <details class="card !p-4">
+                        <summary class="flex justify-between font-semibold">Is emergency available 24×7? <span
+                                class="pl pri text-xl">+</span></summary>
+                        <p class="mut text-sm mt-2">Public listings show the hospital as open round the clock. Please
+                            call 07582-266171 to confirm before travelling.</p>
+                    </details>
+                    <details class="card !p-4">
+                        <summary class="flex justify-between font-semibold">Ayushman card accepted? / आयुष्मान कार्ड?
+                            <span class="pl pri text-xl">+</span></summary>
+                        <p class="mut text-sm mt-2">The hospital is PM-JAY empanelled. Cashless cover depends on your
+                            eligibility and the treatment package – carry your card and ID.</p>
+                    </details>
+                    <details class="card !p-4">
+                        <summary class="flex justify-between font-semibold">What should I carry? <span
+                                class="pl pri text-xl">+</span></summary>
+                        <p class="mut text-sm mt-2">Photo ID, old prescriptions and reports, insurance/Ayushman card,
+                            and your OPD token slip.</p>
+                    </details>
+                    <details class="card !p-4">
+                        <summary class="flex justify-between font-semibold">Payment modes? <span
+                                class="pl pri text-xl">+</span></summary>
+                        <p class="mut text-sm mt-2">Listings mention cash and online modes (UPI, cards, net banking).
+                            Confirm at billing.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="sec">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="h2" data-i="cT">Visit Us</h2>
+                <div class="grid md:grid-cols-3 gap-6 mt-6">
+                    <div class="card text-sm space-y-2">
+                        <p>📍 Khurai Road, Acharya Vidyasagar Marg, Kareela, Shastri Nagar, Sagar, MP 470002</p>
+                        <p>📞 <a class="underline" href="tel:07582266171">07582-266171</a></p>
+                        <p>✉️ btpc.sagar@gmail.com</p>
+                        <p>🌐 <a class="underline" href="https://bhagyodaytirth.org" rel="noopener"
+                                target="_blank">bhagyodaytirth.org</a></p><a class="btn b2 w-full mt-2" target="_blank"
+                            rel="noopener"
+                            href="https://www.google.com/maps/search/?api=1&query=Bhagyoday+Tirth+Chikitsalay+Sagar">🧭
+                            Get Directions</a>
+                    </div>
+                    <div class="md:col-span-2 rounded-2xl overflow-hidden" style="border:1px solid var(--bd)"><iframe
+                            title="Map" loading="lazy" class="w-full h-80" referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps?q=Bhagyoday+Tirth+Chikitsalay+Sagar&output=embed"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="alt" style="border-top:1px solid var(--bd)">
+        <div class="max-w-6xl mx-auto px-4 py-8 text-sm mut">
+            <div class="flex flex-col md:flex-row justify-between gap-3 items-center">
+                <p>© <span id="yr"></span> Concept website for Bhagyoday Tirth Chikitsalay, Sagar</p>
+                <label class="flex items-center gap-2 text-xs"><span id="demoLbl">Demo Mode: ON</span><button
+                        id="demoSw" class="sw" role="switch" aria-checked="true"
+                        aria-label="Demo mode"></button></label>
+            </div>
+            <p class="text-xs mt-3">Unofficial demo built from publicly available information; not affiliated with or
+                endorsed by the hospital. Verify all details with the hospital before visiting. In an emergency call
+                108.</p>
+        </div>
+    </footer>
+
+    <button id="top" class="btn b1 sm" aria-label="Back to top">↑</button>
+    <div id="modal" class="modal" role="dialog" aria-modal="true">
+        <div class="mbox">
+            <p class="font-bold">WhatsApp Message Preview</p>
+            <p class="text-xs mut mb-3">Demo – nothing is sent</p>
+            <div id="waPrev" class="wa"></div><button data-x class="btn b1 w-full mt-4">Close</button>
+        </div>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
